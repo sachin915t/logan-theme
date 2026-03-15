@@ -2,5 +2,3 @@ node_modules
 .vscode
 .vscode-test
 *.vsix
-npm-debug.log
-night-zen-theme-0.0.1.vsix

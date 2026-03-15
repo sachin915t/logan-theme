@@ -1,9 +1,9 @@
 {
-  "name": "night-zen-theme",
-  "displayName": "Night Zen Theme",
+  "name": "logan-night-theme",
+  "displayName": "Logan Night Zen Theme",
   "description": "A soft blackish theme easy on the eyes",
-  "version": "0.0.1",
-  "publisher": "sachin915t",
+  "version": "0.0.2",
+  "publisher": "sachin915",
   "repository": {
   "type": "git",
   "url": "https://github.com/sachin915t/logan-theme"
