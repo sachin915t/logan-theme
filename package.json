@@ -1,0 +1,20 @@
+{
+  "name": "night-zen-theme",
+  "displayName": "Night Zen Theme",
+  "description": "A soft blackish theme easy on the eyes",
+  "version": "0.0.1",
+  "publisher": "sachin",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+  "themes": [
+    {
+      "label": "Night Zen",
+      "uiTheme": "vs-dark",
+      "path": "./themes/night-zen.json"
+    }
+  ]
+}
+}
